@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Salesforce",
+    "category": "CRM",
+    "baseUrl": "https://api.salesforce.com",
+    "apiVersion": "v57.0",
+    "authType": "OAuth2",
+    "description": "Customer relationship management platform",
+    "status": "active",
+    "endpoints": 15,
+    "logo": "🏢"
+  },
+  {
+    "id": 2,
+    "name": "Google APIs",
+    "category": "Cloud Platform",
+    "baseUrl": "https://www.googleapis.com",
+    "apiVersion": "v1",
+    "authType": "OAuth2",
+    "description": "Google Cloud services including Gmail, Calendar, Drive",
+    "status": "active",
+    "endpoints": 25,
+    "logo": "🔵"
+  },
+  {
+    "id": 3,
+    "name": "Azure APIs",
+    "category": "Cloud Platform",
+    "baseUrl": "https://management.azure.com",
+    "apiVersion": "2021-04-01",
+    "authType": "Bearer Token",
+    "description": "Microsoft Azure cloud platform services",
+    "status": "active",
+    "endpoints": 18,
+    "logo": "☁️"
+  },
+  {
+    "id": 4,
+    "name": "Slack",
+    "category": "Communication",
+    "baseUrl": "https://slack.com/api",
+    "apiVersion": "v1",
+    "authType": "OAuth2",
+    "description": "Team communication and messaging platform",
+    "status": "active",
+    "endpoints": 8,
+    "logo": "💬"
+  },
+  {
+    "id": 5,
+    "name": "Stripe",
+    "category": "Payment",
+    "baseUrl": "https://api.stripe.com",
+    "apiVersion": "v1",
+    "authType": "API Key",
+    "description": "Payment processing and billing platform",
+    "status": "active",
+    "endpoints": 20,
+    "logo": "💳"
+  },
+  {
+    "id": 6,
+    "name": "WhatsApp",
+    "category": "Communication",
+    "baseUrl": "https://graph.instagram.com",
+    "apiVersion": "v18.0",
+    "authType": "API Key",
+    "description": "WhatsApp Business API for messaging",
+    "status": "active",
+    "endpoints": 6,
+    "logo": "📱"
+  },
+  {
+    "id": 7,
+    "name": "GitHub",
+    "category": "Development",
+    "baseUrl": "https://api.github.com",
+    "apiVersion": "2022-11-28",
+    "authType": "Bearer Token",
+    "description": "GitHub API for repository management and webhooks",
+    "status": "active",
+    "endpoints": 14,
+    "logo": "🐙"
+  },
+  {
+    "id": 8,
+    "name": "Facebook Graph API",
+    "category": "Social Media",
+    "baseUrl": "https://graph.facebook.com",
+    "apiVersion": "v18.0",
+    "authType": "OAuth2",
+    "description": "Facebook API for pages, ads, and analytics",
+    "status": "active",
+    "endpoints": 12,
+    "logo": "f️"
+  }
+]

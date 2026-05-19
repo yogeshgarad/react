@@ -1,0 +1,133 @@
+{
+  "Salesforce": [
+    {
+      "id": 1,
+      "name": "Create Lead",
+      "method": "POST",
+      "endpoint": "/services/data/v57.0/sobjects/Lead",
+      "description": "Create a new lead in Salesforce",
+      "payload": {
+        "FirstName": "string",
+        "LastName": "string",
+        "Email": "string",
+        "Phone": "string",
+        "Company": "string"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Update Contact",
+      "method": "PATCH",
+      "endpoint": "/services/data/v57.0/sobjects/Contact/{id}",
+      "description": "Update an existing contact",
+      "payload": {
+        "FirstName": "string",
+        "LastName": "string",
+        "Email": "string",
+        "Phone": "string"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Get Opportunities",
+      "method": "GET",
+      "endpoint": "/services/data/v57.0/sobjects/Opportunity",
+      "description": "Retrieve all opportunities",
+      "payload": {}
+    }
+  ],
+  "Google APIs": [
+    {
+      "id": 4,
+      "name": "Create Calendar Event",
+      "method": "POST",
+      "endpoint": "/calendar/v3/calendars/{calendarId}/events",
+      "description": "Create a new event in Google Calendar",
+      "payload": {
+        "summary": "string",
+        "description": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "attendees": "string"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Send Email",
+      "method": "POST",
+      "endpoint": "/gmail/v1/users/me/messages/send",
+      "description": "Send an email via Gmail",
+      "payload": {
+        "to": "string",
+        "subject": "string",
+        "body": "string",
+        "cc": "string"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Add Google Sheet Row",
+      "method": "POST",
+      "endpoint": "/sheets/v4/spreadsheets/{spreadsheetId}/values",
+      "description": "Add a new row to Google Sheets",
+      "payload": {
+        "sheet_name": "string",
+        "col1": "string",
+        "col2": "string",
+        "col3": "string"
+      }
+    }
+  ],
+  "Slack": [
+    {
+      "id": 7,
+      "name": "Send Message",
+      "method": "POST",
+      "endpoint": "/api/chat.postMessage",
+      "description": "Send a message to a Slack channel",
+      "payload": {
+        "channel": "string",
+        "text": "string",
+        "thread_ts": "string"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Create Channel",
+      "method": "POST",
+      "endpoint": "/api/conversations.create",
+      "description": "Create a new Slack channel",
+      "payload": {
+        "name": "string",
+        "is_private": "boolean",
+        "description": "string"
+      }
+    }
+  ],
+  "Stripe": [
+    {
+      "id": 9,
+      "name": "Create Payment Intent",
+      "method": "POST",
+      "endpoint": "/v1/payment_intents",
+      "description": "Create a payment intent for processing payments",
+      "payload": {
+        "amount": "number",
+        "currency": "string",
+        "customer_email": "string"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Create Customer",
+      "method": "POST",
+      "endpoint": "/v1/customers",
+      "description": "Create a new customer",
+      "payload": {
+        "email": "string",
+        "name": "string",
+        "phone": "string"
+      }
+    }
+  ]
+}
