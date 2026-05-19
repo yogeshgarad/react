@@ -100,6 +100,7 @@ export default function Integrations() {
     name: '',
     description: '',
     sourceService: '',
+    destinationService: '',
     selectedMethod: '',
     triggerType: 'Manual',
   });
@@ -276,6 +277,7 @@ export default function Integrations() {
                           description: integ.description,
                           sourceService: integ.sourceService,
                           destinationService: integ.destinationService,
+                          selectedMethod: '',
                           triggerType: integ.triggerType,
                         });
                         setShowEditModal(true);
@@ -921,7 +923,7 @@ export default function Integrations() {
                 });
 
                 setShowAddModal(false);
-                setFormData({ name: '', description: '', sourceService: '', selectedMethod: '', triggerType: 'Manual' });
+                setFormData({ name: '', description: '', sourceService: '', destinationService: '', selectedMethod: '', triggerType: 'Manual' });
                 setPayloadData({});
                 setTestResult(null);
                 setCredentialValidation({ status: null, message: '' });
