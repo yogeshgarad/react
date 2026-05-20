@@ -135,7 +135,7 @@ const Carousel = React.forwardRef<
         <div
           ref={ref}
           onKeyDownCapture={handleKeyDown}
-          className={cn("relative", className)}
+          className={cn("position-relative", className)}
           role="region"
           aria-roledescription="carousel"
           {...props}
@@ -159,8 +159,8 @@ const CarouselContent = React.forwardRef<
       <div
         ref={ref}
         className={cn(
-          "flex",
-          orientation === "horizontal" ? "-ml-4" : "-mt-4 flex-col",
+          "d-flex",
+          orientation === "horizontal" ? "ms-n2" : "ms-0 flex-column",
           className,
         )}
         {...props}
@@ -182,8 +182,8 @@ const CarouselItem = React.forwardRef<
       role="group"
       aria-roledescription="slide"
       className={cn(
-        "min-w-0 shrink-0 grow-0 basis-full",
-        orientation === "horizontal" ? "pl-4" : "pt-4",
+        "min-w-0 flex-shrink-0 flex-grow-0 basis-full",
+        orientation === "horizontal" ? "ps-2" : "pt-2",
         className,
       )}
       {...props}
@@ -204,10 +204,10 @@ const CarouselPrevious = React.forwardRef<
       variant={variant}
       size={size}
       className={cn(
-        "absolute  h-8 w-8 rounded-full",
+        "position-absolute h-8 w-8 rounded-circle",
         orientation === "horizontal"
-          ? "-left-12 top-1/2 -translate-y-1/2"
-          : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
+          ? "start-n3 top-50 translate-middle-y"
+          : "top-n3 start-50 translate-middle-x",
         className,
       )}
       disabled={!canScrollPrev}
@@ -215,7 +215,7 @@ const CarouselPrevious = React.forwardRef<
       {...props}
     >
       <ArrowLeft className="h-4 w-4" />
-      <span className="sr-only">Previous slide</span>
+      <span className="visually-hidden">Previous slide</span>
     </Button>
   );
 });
@@ -233,10 +233,10 @@ const CarouselNext = React.forwardRef<
       variant={variant}
       size={size}
       className={cn(
-        "absolute h-8 w-8 rounded-full",
+        "position-absolute h-8 w-8 rounded-circle",
         orientation === "horizontal"
-          ? "-right-12 top-1/2 -translate-y-1/2"
-          : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
+          ? "end-n3 top-50 translate-middle-y"
+          : "bottom-n3 start-50 translate-middle-x",
         className,
       )}
       disabled={!canScrollNext}
@@ -244,7 +244,7 @@ const CarouselNext = React.forwardRef<
       {...props}
     >
       <ArrowRight className="h-4 w-4" />
-      <span className="sr-only">Next slide</span>
+      <span className="visually-hidden">Next slide</span>
     </Button>
   );
 });
